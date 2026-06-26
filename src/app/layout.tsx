@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import { Atkinson_Hyperlegible } from "next/font/google";
 import "./globals.css";
-import { siteData } from "@/data/site";
 
 const atkinson = Atkinson_Hyperlegible({
   subsets: ["latin"],

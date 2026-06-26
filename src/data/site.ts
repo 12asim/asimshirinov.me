@@ -14,15 +14,17 @@ export const siteData = {
     [
       { text: "I'm Asim Shirinov, a Computer Science student at " },
       { text: "Clarkson University", href: "https://www.clarkson.edu/" },
-      { text: " with a strong interest in building efficient and scalable software solutions. " },
+      { text: " with a strong interest in building efficient and scalable software." },
     ],
     [
-      { text: "I am currently building my foundation in computer science through coursework, personal projects, and research, with a strong focus on algorithms, data structures, and object-oriented programming." }
+      { text: "My interests include algorithms, data structures, object-oriented programming, and machine learning. I strengthen these skills through coursework, personal projects, and research." }
     ],
     [
-      { text: " I currently work as a machine learning researcher, applying linear discriminant analysis (LDA) and deep learning methods to chemical data provided by " },
+      { text: "I previously conducted machine learning research in the " },
       { text: "Andreescu Lab", href: "https://www.andreesculab.com/" },
-      { text: " to improve PFAS detection in drinking water." }
+      { text: " on PFAS detection in drinking water. This summer, I am developing an AI-assisted pipeline for photoplethysmography (PPG) data under Professor Mahesh Banavar at " },
+      { text: "Clarkson University", href: "https://www.clarkson.edu/" },
+      { text: "." }
     ]
   ],
 

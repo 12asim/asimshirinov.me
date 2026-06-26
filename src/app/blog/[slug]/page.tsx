@@ -3,7 +3,10 @@ import { siteData } from "@/data/site";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowLeft } from "lucide-react";
-import { HighlightedParagraph } from "@/components/HighlightedParagraph";
+import {
+    HighlightedParagraph,
+    type ParagraphPart,
+} from "@/components/HighlightedParagraph";
 
 export async function generateStaticParams() {
     return siteData.blog.map((post) => ({
@@ -80,7 +83,7 @@ export default async function BlogPost({ params }: { params: Promise<{ slug: str
                     post.content.map((paragraph, idx) => (
                         <HighlightedParagraph
                             key={idx}
-                            parts={paragraph as any}
+                            parts={paragraph as ParagraphPart[]}
                             className="mb-5 last:mb-0"
                         />
                     ))
