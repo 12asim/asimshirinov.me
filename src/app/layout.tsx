@@ -12,7 +12,7 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://asimshirinov.me"),
   title: "Asim Shirinov",
   description:
-    "Asim Shirinov — Computer Science student at Clarkson University. Explore projects, research in machine learning & PFAS detection, blog posts, and more.",
+    "Asim Shirinov — Computer Engineering student at Clarkson University. Explore projects and research in machine learning & PFAS detection.",
   icons: {
     icon: [
       { url: "/favicon-32x32.png", sizes: "32x32", type: "image/png" },
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Asim Shirinov",
     description:
-      "Asim Shirinov — Computer Science student at Clarkson University. Explore projects, research in machine learning & PFAS detection, blog posts, and more.",
+      "Asim Shirinov — Computer Engineering student at Clarkson University. Explore projects and research in machine learning & PFAS detection.",
     url: "https://asimshirinov.me",
     siteName: "Asim Shirinov",
     type: "website",
@@ -40,7 +40,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Asim Shirinov",
     description:
-      "Asim Shirinov — Computer Science student at Clarkson University. Explore projects, research in machine learning & PFAS detection, blog posts, and more.",
+      "Asim Shirinov — Computer Engineering student at Clarkson University. Explore projects and research in machine learning & PFAS detection.",
     images: ["/og-image.jpg"],
   },
 };

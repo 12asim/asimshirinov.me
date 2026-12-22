@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import { Hero } from "@/components/Hero";
 import { About } from "@/components/About";
-import { Blog } from "@/components/Blog";
 import { Footer } from "@/components/Footer";
 import { siteData } from "@/data/site";
 
@@ -20,7 +19,7 @@ const jsonLd = {
   name: "Asim Shirinov",
   url: "https://asimshirinov.me",
   image: "https://asimshirinov.me/og-image.jpg",
-  jobTitle: "Computer Science Student",
+  jobTitle: "Computer Engineering Student",
   affiliation: {
     "@type": "CollegeOrUniversity",
     name: "Clarkson University",
@@ -37,10 +36,7 @@ export default function Home() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
       <Hero />
-      <div className="flex flex-col gap-10">
-        <About />
-        <Blog />
-      </div>
+      <About />
       <Footer />
     </>
   );
