@@ -20,7 +20,7 @@ export const siteData = {
     [
       { text: "I study computer engineering at " },
       { text: "Clarkson University", href: "https://www.clarkson.edu/" },
-      { text: ". I've been coding since I was 12, when I started making games in Scratch." },
+      { text: ", where I'm in the Honors Program. I've been coding since I was 12, when I started making games in Scratch." },
     ],
     [
       { text: "This past summer I worked with Professor Mahesh Banavar on " },
@@ -33,7 +33,9 @@ export const siteData = {
       { text: ", working on detecting PFAS (\"forever chemicals\") in drinking water." },
     ],
     [
-      { text: "This fall I also started working as a tutor and a tour guide." },
+      { text: "I'm also the webmaster for the " },
+      { text: "Honors Program website", href: "https://clarksonhonors.org/" },
+      { text: ", where students submit their service hours and professional events for approval. This fall I started working as a tutor and tour guide." },
     ],
   ],
 };
