@@ -12,20 +12,20 @@ export const siteData = {
   aboutHighlights: ["Clarkson University", "C++", "Next.js"],
   aboutParagraphs: [
     [
-      { text: "I'm Asim Shirinov, a Computer Engineering student at " },
+      { text: "I study computer engineering at " },
       { text: "Clarkson University", href: "https://www.clarkson.edu/" },
-      { text: " with a strong interest in building efficient and scalable software." },
+      { text: ". I've been coding since I was 12, when I started making games in Scratch." },
     ],
     [
-      { text: "My interests include algorithms, data structures, object-oriented programming, and machine learning. I strengthen these skills through coursework, personal projects, and research." }
+      { text: "This past summer I worked with Professor Mahesh Banavar on " },
+      { text: "software that recognizes people by their pulse", href: "https://github.com/12asim/ppg-authentication-agent" },
+      { text: ". It uses PPG, the same kind of light sensor signal a smartwatch uses to read your heart rate." },
     ],
     [
-      { text: "I previously conducted machine learning research in the " },
+      { text: "Before that, I did machine learning research in the " },
       { text: "Andreescu Lab", href: "https://www.andreesculab.com/" },
-      { text: " on PFAS detection in drinking water. This past summer, I developed an AI-assisted pipeline for photoplethysmography (PPG) data under Professor Mahesh Banavar at " },
-      { text: "Clarkson University", href: "https://www.clarkson.edu/" },
-      { text: "." }
-    ]
+      { text: ", working on detecting PFAS (\"forever chemicals\") in drinking water." },
+    ],
   ],
   footerText: "© 2026 Asim Shirinov. All rights reserved."
 };
