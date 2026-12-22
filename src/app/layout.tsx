@@ -54,7 +54,7 @@ export default function RootLayout({
       <body
         className="font-sans bg-white text-neutral-900 antialiased"
       >
-        <main className="max-w-[740px] mx-auto px-6 py-6 min-h-dvh flex flex-col justify-center gap-6 sm:gap-8">
+        <main className="max-w-[740px] mx-auto px-5 pt-8 pb-10 sm:px-6 sm:py-6 min-h-dvh flex flex-col sm:justify-center gap-4 sm:gap-8">
           {children}
         </main>
       </body>

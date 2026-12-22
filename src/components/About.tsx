@@ -29,10 +29,10 @@ export function About() {
     const { aboutParagraphs, projectPhoto } = siteData;
 
     return (
-        <section className="space-y-3 text-[17px] leading-normal sm:text-lg sm:leading-relaxed">
+        <section className="space-y-4 sm:space-y-3 text-[17px] leading-normal sm:text-lg sm:leading-relaxed">
             {aboutParagraphs.map((parts, idx) =>
                 idx === projectPhoto.paragraph ? (
-                    <div key={idx} className="grid gap-3 sm:grid-cols-[1fr_250px] sm:gap-6 sm:items-center">
+                    <div key={idx} className="grid gap-4 sm:grid-cols-[1fr_250px] sm:gap-6 sm:items-center">
                         <Paragraph parts={parts} />
                         <figure>
                             <Image
