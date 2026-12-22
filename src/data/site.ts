@@ -22,7 +22,7 @@ export const siteData = {
     [
       { text: "I previously conducted machine learning research in the " },
       { text: "Andreescu Lab", href: "https://www.andreesculab.com/" },
-      { text: " on PFAS detection in drinking water. This summer, I am developing an AI-assisted pipeline for photoplethysmography (PPG) data under Professor Mahesh Banavar at " },
+      { text: " on PFAS detection in drinking water. This past summer, I developed an AI-assisted pipeline for photoplethysmography (PPG) data under Professor Mahesh Banavar at " },
       { text: "Clarkson University", href: "https://www.clarkson.edu/" },
       { text: "." }
     ]
