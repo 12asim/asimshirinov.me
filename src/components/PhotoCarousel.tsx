@@ -5,16 +5,13 @@ import Image from "next/image";
 import { ChevronRight } from "lucide-react";
 
 const photos = [
-    { src: "/IMG_9113.JPG", alt: "Asim Shirinov smiling outdoors" },
-    { src: "/IMG_8766.JPG", alt: "Asim Shirinov portrait photo" },
-    { src: "/IMG_0156.JPG", alt: "Asim Shirinov at Clarkson University" },
-    // { src: "/IMG_8534.JPG", alt: "Asim Shirinov" },
-    // { src: "/IMG_8538.JPG", alt: "Asim Shirinov" },
-    { src: "/IMG_8544.JPG", alt: "Asim Shirinov candid photo" },
-    { src: "/IMG_8596.JPG", alt: "Asim Shirinov photo" },
-    { src: "/IMG_9334.JPG", alt: "Asim Shirinov casual photo" },
-    { src: "/IMG_9538.JPG", alt: "Asim Shirinov outdoors" },
-    { src: "/IMG_9721.JPG", alt: "Asim Shirinov personal photo" },
+    { src: "/IMG_9113.JPG", alt: "Asim Shirinov smiling in front of autumn trees at night" },
+    { src: "/IMG_8766.JPG", alt: "Hands typing at a desk with code on the monitor and network cables around the keyboard" },
+    { src: "/IMG_0156.JPG", alt: "Sign for the Hilles building at Harvard, 59 Shepard St." },
+    { src: "/IMG_8544.JPG", alt: "Google office building seen from the street" },
+    { src: "/IMG_8596.JPG", alt: "Sunset at the end of an alley beside an ivy-covered wall" },
+    { src: "/IMG_9538.JPG", alt: "Orchestra performing on stage in a concert hall" },
+    { src: "/IMG_9721.JPG", alt: "Log bridge over a stream in a snowy forest" },
 ];
 
 export default function PhotoCarousel() {
@@ -37,12 +34,14 @@ export default function PhotoCarousel() {
 
     return (
         <div className="shrink-0 relative">
-            <div
-                className="relative w-28 h-28 sm:w-40 sm:h-40 cursor-pointer group"
+            <button
+                type="button"
+                aria-label={`${currentPhoto.alt}. Show next photo`}
+                className="relative block w-28 h-28 sm:w-40 sm:h-40 cursor-pointer group"
                 onClick={handleClick}
             >
                 {nextPhotos.map((photo, index) => (
-                    <div
+                    <span
                         key={`fan-${index}`}
                         className={`absolute inset-0 w-full h-full rounded-md border border-slate-300 bg-slate-200 overflow-hidden transition-all duration-300 pointer-events-none ${index === 0
                             ? "opacity-0 group-hover:opacity-60 group-hover:rotate-[-6deg] group-hover:-translate-x-1 group-hover:-translate-y-1"
@@ -54,16 +53,16 @@ export default function PhotoCarousel() {
                     >
                         <Image
                             src={photo.src}
-                            alt={photo.alt}
+                            alt=""
                             fill
                             className="object-cover"
                             sizes="(max-width: 640px) 112px, 160px"
                             draggable={false}
                         />
-                    </div>
+                    </span>
                 ))}
 
-                <div className="relative z-10 w-full h-full rounded-sm bg-neutral-200 overflow-hidden">
+                <span className="relative z-10 block w-full h-full rounded-sm bg-neutral-200 overflow-hidden">
                     <Image
                         src={currentPhoto.src}
                         alt={currentPhoto.alt}
@@ -73,12 +72,15 @@ export default function PhotoCarousel() {
                         sizes="(max-width: 640px) 112px, 160px"
                         draggable={false}
                     />
-                </div>
+                </span>
 
-                <div className="absolute inset-0 z-20 flex items-center justify-center rounded-md bg-black/0 group-hover:bg-black/10 transition-all duration-200">
+                <span className="absolute inset-0 z-20 flex items-center justify-center rounded-md bg-black/0 group-hover:bg-black/10 transition-all duration-200">
                     <ChevronRight className="text-white opacity-0 group-hover:opacity-100 transition-opacity duration-200 bg-black/40 rounded-full p-0.5 w-6 h-6 sm:w-8 sm:h-8" strokeWidth={2.5} />
-                </div>
-            </div>
+                </span>
+            </button>
+            <p className="mt-1.5 w-28 sm:w-40 text-center text-sm text-neutral-600 tabular-nums" aria-live="polite">
+                {currentPhotoIndex + 1}/{photos.length}
+            </p>
         </div>
     );
 }
