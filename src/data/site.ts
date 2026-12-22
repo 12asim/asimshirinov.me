@@ -1,15 +1,14 @@
 export const siteData = {
   name: "Asim Shirinov",
   titleDesc: "Personal website of Asim Shirinov, a Computer Engineering student at Clarkson University. Projects, research, and contact information.",
-  typewriter: ["CompE @ Clarkson University", "Interested in software and machine learning"],
+  tagline: "Looking for 2027 internships.",
   socials: [
-    { label: "email", href: "mailto:asim.tehmezoglu@gmail.com" },
+    { label: "Email", href: "mailto:asim.tehmezoglu@gmail.com" },
     { label: "GitHub", href: "https://github.com/12asim" },
     { label: "LinkedIn", href: "https://www.linkedin.com/in/shirinovasim/" },
-    { label: "resume", href: "https://github.com/12asim" },
+    { label: "Resume", href: "https://github.com/12asim" },
     { label: "Instagram", href: "https://www.instagram.com/asimsshirinov/" },
   ],
-  aboutHighlights: ["Clarkson University", "C++", "Next.js"],
   aboutParagraphs: [
     [
       { text: "I study computer engineering at " },

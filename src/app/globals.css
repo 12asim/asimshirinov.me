@@ -1,13 +1,12 @@
 @import "tailwindcss";
 
 @theme {
-  --font-sans: var(--font-atkinson), ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  --font-sans: var(--font-source-sans), ui-sans-serif, system-ui, sans-serif;
+  /* dark green accent */
+  --color-accent: #004e42;
 }
 
-/* Light mode selection colors */
 ::selection {
-  background-color: #bfdbfe;
-  /* blue-200 */
-  color: #1e3a8a;
-  /* blue-900 */
+  background-color: var(--color-accent);
+  color: #fff;
 }

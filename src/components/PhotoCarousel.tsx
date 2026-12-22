@@ -38,7 +38,7 @@ export default function PhotoCarousel() {
     return (
         <div className="shrink-0 relative">
             <div
-                className="relative w-28 h-28 sm:w-48 sm:h-48 cursor-pointer group"
+                className="relative w-28 h-28 sm:w-40 sm:h-40 cursor-pointer group"
                 onClick={handleClick}
             >
                 {nextPhotos.map((photo, index) => (
@@ -57,20 +57,20 @@ export default function PhotoCarousel() {
                             alt={photo.alt}
                             fill
                             className="object-cover"
-                            sizes="(max-width: 640px) 128px, 192px"
+                            sizes="(max-width: 640px) 112px, 160px"
                             draggable={false}
                         />
                     </div>
                 ))}
 
-                <div className="relative z-10 w-full h-full rounded-md border border-slate-300 bg-slate-200 overflow-hidden transition-all duration-300 shadow-sm">
+                <div className="relative z-10 w-full h-full rounded-sm bg-neutral-200 overflow-hidden">
                     <Image
                         src={currentPhoto.src}
                         alt={currentPhoto.alt}
                         fill
                         className="object-cover"
                         priority
-                        sizes="(max-width: 640px) 128px, 192px"
+                        sizes="(max-width: 640px) 112px, 160px"
                         draggable={false}
                     />
                 </div>

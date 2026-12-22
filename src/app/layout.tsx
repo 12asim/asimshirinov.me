@@ -1,18 +1,17 @@
 import type { Metadata } from "next";
-import { Atkinson_Hyperlegible } from "next/font/google";
+import { Source_Sans_3 } from "next/font/google";
 import "./globals.css";
 
-const atkinson = Atkinson_Hyperlegible({
+const sourceSans = Source_Sans_3({
   subsets: ["latin"],
-  weight: ["400", "700"],
-  variable: "--font-atkinson",
+  variable: "--font-source-sans",
 });
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://asimshirinov.me"),
   title: "Asim Shirinov",
   description:
-    "Asim Shirinov — Computer Engineering student at Clarkson University. Explore projects and research in machine learning & PFAS detection.",
+    "Asim Shirinov studies computer engineering at Clarkson University. Machine learning research, projects and contact links.",
   icons: {
     icon: [
       { url: "/favicon-32x32.png", sizes: "32x32", type: "image/png" },
@@ -23,7 +22,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Asim Shirinov",
     description:
-      "Asim Shirinov — Computer Engineering student at Clarkson University. Explore projects and research in machine learning & PFAS detection.",
+      "Asim Shirinov studies computer engineering at Clarkson University. Machine learning research, projects and contact links.",
     url: "https://asimshirinov.me",
     siteName: "Asim Shirinov",
     type: "website",
@@ -40,7 +39,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Asim Shirinov",
     description:
-      "Asim Shirinov — Computer Engineering student at Clarkson University. Explore projects and research in machine learning & PFAS detection.",
+      "Asim Shirinov studies computer engineering at Clarkson University. Machine learning research, projects and contact links.",
     images: ["/og-image.jpg"],
   },
 };
@@ -51,11 +50,11 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className="scroll-smooth">
+    <html lang="en" className={sourceSans.variable}>
       <body
-        className={`${atkinson.variable} font-sans bg-[#fbfbf9] text-slate-800 antialiased min-h-screen selection:bg-blue-200 selection:text-blue-900`}
+        className="font-sans bg-white text-neutral-900 antialiased"
       >
-        <main className="max-w-[760px] mx-auto px-4 sm:px-6 py-4 sm:py-6 min-h-dvh flex flex-col justify-center gap-4 sm:gap-12">
+        <main className="max-w-[640px] mx-auto px-6 py-6 min-h-dvh flex flex-col justify-center gap-6 sm:gap-10">
           {children}
         </main>
       </body>
