@@ -32,5 +32,8 @@ export const siteData = {
       { text: "Andreescu Lab", href: "https://www.andreesculab.com/" },
       { text: ", working on detecting PFAS (\"forever chemicals\") in drinking water." },
     ],
+    [
+      { text: "This fall I also started working as a tutor and a tour guide." },
+    ],
   ],
 };
