@@ -1,7 +1,7 @@
 export const siteData = {
   name: "Asim Shirinov",
   titleDesc: "Personal website of Asim Shirinov, a Computer Engineering student at Clarkson University. Projects, research, and contact information.",
-  tagline: "Looking for 2027 internships.",
+  tagline: "Class of 2029. Looking for 2027 internships.",
   socials: [
     { label: "Email", href: "mailto:asim.tehmezoglu@gmail.com" },
     { label: "GitHub", href: "https://github.com/12asim" },
