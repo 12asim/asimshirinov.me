@@ -9,6 +9,13 @@ export const siteData = {
     { label: "Resume", href: "https://github.com/12asim" },
     { label: "Instagram", href: "https://www.instagram.com/asimsshirinov/" },
   ],
+  // Shown beside the paragraph at this position (0 is the first one)
+  projectPhoto: {
+    paragraph: 1,
+    src: "/poster.jpg",
+    alt: "Asim Shirinov standing next to a research poster about PPG signal processing and authentication",
+    caption: "Presenting it at Clarkson, summer 2026",
+  },
   aboutParagraphs: [
     [
       { text: "I study computer engineering at " },
