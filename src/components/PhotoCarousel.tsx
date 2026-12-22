@@ -8,6 +8,7 @@ const photos = [
     { src: "/IMG_9113.JPG", alt: "Asim Shirinov smiling in front of autumn trees at night" },
     { src: "/IMG_8766.JPG", alt: "Hands typing at a desk with code on the monitor and network cables around the keyboard" },
     { src: "/IMG_0156.JPG", alt: "Sign for the Hilles building at Harvard, 59 Shepard St." },
+    { src: "/skating.jpg", alt: "Asim Shirinov smiling in a fur hat and black jacket on a snowy night" },
     { src: "/IMG_8544.JPG", alt: "Google office building seen from the street" },
     { src: "/IMG_8596.JPG", alt: "Sunset at the end of an alley beside an ivy-covered wall" },
     { src: "/IMG_9538.JPG", alt: "Orchestra performing on stage in a concert hall" },
