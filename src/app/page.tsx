@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import { Hero } from "@/components/Hero";
 import { About } from "@/components/About";
-import { Footer } from "@/components/Footer";
 import { siteData } from "@/data/site";
 
 export const metadata: Metadata = {
@@ -37,7 +36,6 @@ export default function Home() {
       />
       <Hero />
       <About />
-      <Footer />
     </>
   );
 }

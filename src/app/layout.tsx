@@ -55,7 +55,7 @@ export default function RootLayout({
       <body
         className={`${atkinson.variable} font-sans bg-[#fbfbf9] text-slate-800 antialiased min-h-screen selection:bg-blue-200 selection:text-blue-900`}
       >
-        <main className="max-w-[760px] mx-auto px-6 py-16 md:py-24 space-y-20">
+        <main className="max-w-[760px] mx-auto px-4 sm:px-6 py-4 sm:py-6 min-h-dvh flex flex-col justify-center gap-4 sm:gap-12">
           {children}
         </main>
       </body>

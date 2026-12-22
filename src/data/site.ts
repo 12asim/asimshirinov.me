@@ -5,7 +5,7 @@ export const siteData = {
   socials: [
     { label: "email", href: "mailto:asim.tehmezoglu@gmail.com" },
     { label: "GitHub", href: "https://github.com/12asim" },
-    { label: "LinkedIn", href: "https://www.linkedin.com/in/asimshirinov/" },
+    { label: "LinkedIn", href: "https://www.linkedin.com/in/shirinovasim/" },
     { label: "resume", href: "https://github.com/12asim" },
     { label: "Instagram", href: "https://www.instagram.com/asimsshirinov/" },
   ],
@@ -27,5 +27,4 @@ export const siteData = {
       { text: ", working on detecting PFAS (\"forever chemicals\") in drinking water." },
     ],
   ],
-  footerText: "© 2026 Asim Shirinov. All rights reserved."
 };

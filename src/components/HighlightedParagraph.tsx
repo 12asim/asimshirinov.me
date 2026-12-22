@@ -22,7 +22,7 @@ export function HighlightedParagraph({ parts, highlights = [], className = "" }:
                             href={part.href}
                             target="_blank"
                             rel="noopener noreferrer"
-                            className="inline-block font-semibold text-slate-900 bg-blue-100/50 hover:bg-blue-200/50 px-1 py-0.5 rounded-sm transition-all duration-200 ease-out hover:scale-103 no-underline"
+                            className="box-decoration-clone font-semibold text-slate-900 bg-blue-100/50 hover:bg-blue-200/50 px-1 py-0.5 rounded-sm transition-colors duration-200 ease-out no-underline"
                         >
                             {part.text}
                         </a>

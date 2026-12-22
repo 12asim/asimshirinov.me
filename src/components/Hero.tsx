@@ -14,7 +14,7 @@ const iconMap: Record<string, React.ReactNode> = {
 
 export function Hero() {
     return (
-        <section className="flex flex-col sm:flex-row items-center sm:items-start gap-6 sm:gap-10 sm:ml-6 md:ml-8 select-none">
+        <section className="flex flex-col sm:flex-row items-center sm:items-start gap-3 sm:gap-10 sm:ml-6 md:ml-8 select-none">
             <PhotoCarousel />
 
             <div className="flex flex-col justify-center sm:pt-4 text-center sm:text-left">

@@ -38,7 +38,7 @@ export default function PhotoCarousel() {
     return (
         <div className="shrink-0 relative">
             <div
-                className="relative w-32 h-32 sm:w-48 sm:h-48 cursor-pointer group"
+                className="relative w-28 h-28 sm:w-48 sm:h-48 cursor-pointer group"
                 onClick={handleClick}
             >
                 {nextPhotos.map((photo, index) => (
